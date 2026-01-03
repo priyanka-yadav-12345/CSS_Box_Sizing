@@ -1,0 +1,6 @@
+#box{
+    width:500px;
+    border:100px solid black;
+    padding:50px;
+    box-sizing:border-box;
+}
